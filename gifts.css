@@ -1,0 +1,19 @@
+.dd {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+ 
+}
+.A{
+    width: 300px;
+    height: 300px;
+    flex-shrink: 0;
+    margin: 0;
+    overflow: auto;
+}
+.B{
+    margin-left: 310px;
+}
+.C{
+ margin-left: 345px;
+}
